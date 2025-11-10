@@ -1,0 +1,22 @@
+# Docker Ignore File
+
+# Ignore node_modules, as they will be installed inside the container
+node_modules
+
+# Ignore build artifacts
+dist
+
+# Ignore logs and temporary files
+npm-debug.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE and editor files
+.vscode
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln

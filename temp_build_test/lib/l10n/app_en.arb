@@ -1,0 +1,20 @@
+{
+  "@@locale": "en",
+  "welcomeHeadline": "Drive Your Ambition.",
+  "welcomeSubtext": "Unlock exclusive access to premium vehicles and experience the ultimate freedom of the open road.",
+  "getStartedButton": "Get Started",
+  "signInButton": "Already have an account? Sign In",
+  "loginTitle": "Welcome Back",
+  "loginSubtext": "Sign in to continue your journey.",
+  "registrationTitle": "Create Your Account",
+  "registrationSubtext": "Join us and start your premium experience.",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "fullNameLabel": "Full Name",
+  "loginButton": "Login",
+  "registerButton": "Create Account",
+  "noAccountPrompt": "Don't have an account?",
+  "signUpLink": "Sign Up",
+  "hasAccountPrompt": "Already have an account?",
+  "signInLink": "Sign In"
+}

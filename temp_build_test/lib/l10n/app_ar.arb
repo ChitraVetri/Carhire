@@ -1,0 +1,20 @@
+{
+  "@@locale": "ar",
+  "welcomeHeadline": "قُد طموحك.",
+  "welcomeSubtext": "افتح الوصول الحصري إلى المركبات الفاخرة واختبر الحرية المطلقة على الطريق المفتوح.",
+  "getStartedButton": "ابدأ الآن",
+  "signInButton": "هل لديك حساب بالفعل؟ تسجيل الدخول",
+  "loginTitle": "أهلاً بعودتك",
+  "loginSubtext": "سجل الدخول لمتابعة رحلتك.",
+  "registrationTitle": "أنشئ حسابك",
+  "registrationSubtext": "انضم إلينا وابدأ تجربتك المميزة.",
+  "emailLabel": "البريد الإلكتروني",
+  "passwordLabel": "كلمة المرور",
+  "fullNameLabel": "الاسم الكامل",
+  "loginButton": "تسجيل الدخول",
+  "registerButton": "إنشاء حساب",
+  "noAccountPrompt": "ليس لديك حساب؟",
+  "signUpLink": "انشاء حساب",
+  "hasAccountPrompt": "هل لديك حساب بالفعل؟",
+  "signInLink": "تسجيل الدخول"
+}
